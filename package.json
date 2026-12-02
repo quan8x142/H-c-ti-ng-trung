@@ -1,0 +1,15 @@
+{
+  "name": "han-ngu-sach-android",
+  "version": "1.0.0",
+  "description": "App học tiếng Trung Android APK",
+  "scripts": {
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
