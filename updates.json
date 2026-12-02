@@ -1,0 +1,28 @@
+{
+  "latestApkVersion": "1.0.0",
+  "releaseNotes": "Phiên bản đầu tiên hỗ trợ học Flashcard SRS, phát âm tiếng Trung và đồng bộ từ vựng Online.",
+  "apkDownloadUrl": "https://github.com/quan8x142/Hchn-ng-/releases/latest/download/app-debug.apk",
+  "cards": [
+    {
+      "hanzi": "铁",
+      "pinyin": "tiě",
+      "meaning": "Sắt",
+      "breakdown": "Bộ Kim (钅 - kim loại) + 失",
+      "example": "钢铁 (Sắt thép)"
+    },
+    {
+      "hanzi": "烧",
+      "pinyin": "shāo",
+      "meaning": "Đốt, nung",
+      "breakdown": "Bộ Hỏa (火 - lửa) + 尧",
+      "example": "烧砖 (Nung gạch)"
+    },
+    {
+      "hanzi": "瓦",
+      "pinyin": "wǎ",
+      "meaning": "Ngói",
+      "breakdown": "Bộ Ngõa (瓦 - viên ngói)",
+      "example": "屋瓦 (Ngói lợp nhà)"
+    }
+  ]
+}
